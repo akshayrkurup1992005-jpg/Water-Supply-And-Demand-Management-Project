@@ -110,18 +110,18 @@ The analysis is intended to support understanding of:
 
 ## 9. Project Screenshots
 
-The charts exported from the notebook should be stored in the `graphs/` folder. Add or retain the PNG files there, then embed them below using their exact filenames.
+The charts exported from the notebook should be stored in the `Screenshots/` folder. Add or retain the PNG files there, then embed them below using their exact filenames.
 
 ### Missing Values Heatmap
-![Missing Values Heatmap](graphs/Missing_Values_Heatmap.png)
+![Missing Values Heatmap](Screenshots/Missing_Values_Heatmap.png)
 
 ### Correlation Heatmap
-![Correlation Heatmap](graphs/Correlation_Heatmap_of_Water_Supply_and_Demand.png)
+![Correlation Heatmap](Screenshots/Correlation_Heatmap_of_Water_Supply_and_Demand.png)
 
 ### Monthly Average Potable Water Supply
-![Monthly Average Potable Water Supply](graphs/Monthly_Average_Potable_Water_Supply.png)
+![Monthly Average Potable Water Supply](Screenshots/Monthly_Average_Potable_Water_Supply.png)
 
-> To display the remaining charts, add more image entries using the exact PNG filenames in the `graphs/` folder. GitHub paths and filenames are case-sensitive.
+> To display the remaining charts, add more image entries using the exact PNG filenames in the `Screenshots/` folder. GitHub paths and filenames are case-sensitive.
 
 ## 10. Project Structure
 
@@ -131,7 +131,7 @@ California-Water-Supply-and-Demand-Analysis/
 ├── clearinghouse_report (1).csv
 ├── Water_Supply_and_Demand_Management_English_Only_Insights.ipynb
 ├── System_Architecture_Diagram.pdf
-├── graphs/
+├── Screenshots/
 │   ├── Missing_Values_Heatmap.png
 │   ├── Correlation_Heatmap_of_Water_Supply_and_Demand.png
 │   ├── Monthly_Average_Potable_Water_Supply.png
